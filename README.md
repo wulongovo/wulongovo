@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm ZhuanZhi
+# 👋 Hi, I'm wulong
 
 ### 🤖 AI大模型训练工程师
 
